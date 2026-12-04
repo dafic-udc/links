@@ -41,10 +41,6 @@ Destacado:
       url: "https://udcgal.sharepoint.com/:f:/s/Rep.EstudiantesFICsloestudiantes/EnjrP28jiWdOmtGDN5BxV2kBG0J0_Oe7LaWB3u59hMfGSQ?e=keOnQl"
       icon: "./assets/img/icons/pencil.svg"
 
-    - text: "[TFG] Cátedra Aldaba-WIB: I Premios ao mellor TFG"
-      url: "https://aldaba.es/media/epvkmztl/i_premios_mejor_tfg_aldabawib.pdf"
-      icon: "./assets/img/icons/award.svg"
-
 FIC:
   name: "👨‍💻 La FIC 👨‍💻"
   links:
