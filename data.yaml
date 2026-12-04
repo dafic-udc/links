@@ -13,19 +13,6 @@
 #       url: ""
 #       icon: ""
 
-Grupos_26_27:
-    name: "💬 Grupos de WhatsApp 1º 2026/27 💬"
-    links:     
-      - text: "1º GEI UDC 26/27"
-        url: "https://chat.whatsapp.com/BCwPv92crJEKEBOkW3humQ"
-        icon: "./assets/img/icons/brand-whatsapp.svg"
-      - text: "1º GCED UDC 26/27"
-        url: "https://chat.whatsapp.com/GO3cmjLknPz8g46R1w2AwS"
-        icon: "./assets/img/icons/brand-whatsapp.svg"
-      - text: "1º GIA UDC 26/27"
-        url: "https://chat.whatsapp.com/Ix9MhdXTCdv2Usp6xzSw2r"
-        icon: "./assets/img/icons/brand-whatsapp.svg"
-
 Destacado:
   name: "⭐ Destacado ⭐"
   links:
@@ -37,8 +24,12 @@ Destacado:
       url: "https://udcgal.sharepoint.com/sites/PATFICUDC/Documentos%20compartidos/Forms/AllItems.aspx"
       icon: "./assets/img/icons/info-circle.svg"
 
-    - text: "Repositorio de Exámenes y Apuntes"
+    - text: "Repositorio de Exames"
       url: "https://udcgal.sharepoint.com/:f:/s/Rep.EstudiantesFICsloestudiantes/EnjrP28jiWdOmtGDN5BxV2kBG0J0_Oe7LaWB3u59hMfGSQ?e=keOnQl"
+      icon: "./assets/img/icons/pencil.svg"
+
+    - text: "Repositorio de Apuntes"
+      url: "https://udcgal.sharepoint.com/:f:/s/Rep.EstudiantesFICsloestudiantes/IgDQUbzsLPc0Sorp234je-wiAfuCkfKA1kxMUpRGeX1SC8E?e=cpC20f"
       icon: "./assets/img/icons/pencil.svg"
 
 FIC:
@@ -108,6 +99,9 @@ GEI:
     - text: "Horarios e Exames - GEI"
       url: "https://www.fic.udc.es/gl/horarios-e-exames"
       icon: "./assets/img/icons/table.svg"
+    - text: "1º GEI UDC 26/27"
+      url: "https://chat.whatsapp.com/BCwPv92crJEKEBOkW3humQ"
+      icon: "./assets/img/icons/brand-whatsapp.svg"
     - text: "2º GEI UDC 26/27"
       url: "https://chat.whatsapp.com/KT0eYgATzwJ72oOat2A2KC"
       icon: "./assets/img/icons/brand-whatsapp.svg"
@@ -130,6 +124,9 @@ GCED:
     - text: "Horarios e Exames - GCED"
       url: "https://www.fic.udc.es/gl/horarios-e-exames-gced"
       icon: "./assets/img/icons/table.svg"
+    - text: "1º GCED UDC 26/27"
+      url: "https://chat.whatsapp.com/GO3cmjLknPz8g46R1w2AwS"
+      icon: "./assets/img/icons/brand-whatsapp.svg"
     - text: "2º GCED UDC 26/27"
       url: "https://chat.whatsapp.com/C9DHgS5BVdOBYriQuU4ujK"
       icon: "./assets/img/icons/brand-whatsapp.svg"
@@ -146,6 +143,9 @@ GIA:
     - text: "Horarios e Exames - GIA"
       url: "https://www.fic.udc.es/gl/horarios-y-examenes-0"
       icon: "./assets/img/icons/table.svg"
+    - text: "1º GIA UDC 26/27"
+      url: "https://chat.whatsapp.com/Ix9MhdXTCdv2Usp6xzSw2r"
+      icon: "./assets/img/icons/brand-whatsapp.svg"
     - text: "2º GIA UDC 26/27"
       url: "https://chat.whatsapp.com/D7jSWPplhrfJeNOn6v7CPA"
       icon: "./assets/img/icons/brand-whatsapp.svg"
