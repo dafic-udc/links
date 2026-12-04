@@ -41,6 +41,10 @@ Destacado:
       url: "https://udcgal.sharepoint.com/:f:/s/Rep.EstudiantesFICsloestudiantes/EnjrP28jiWdOmtGDN5BxV2kBG0J0_Oe7LaWB3u59hMfGSQ?e=keOnQl"
       icon: "./assets/img/icons/pencil.svg"
 
+    - text: "Repositorio de Apuntes"
+      url: "https://udcgal.sharepoint.com/:f:/s/Rep.EstudiantesFICsloestudiantes/IgDQUbzsLPc0Sorp234je-wiAfuCkfKA1kxMUpRGeX1SC8E?e=cpC20f"
+      icon: "./assets/img/icons/pencil.svg"
+
     - text: "[TFE] Cátedra Denodo: Premios Paula Montoto Castelao curso 2025/2026"
       url: "https://www.catedradenodo.com/premios"
       icon: "./assets/img/icons/award.svg"
